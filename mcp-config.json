@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "spider-mcp": {
+      "command": "node",
+      "args": ["src/mcp/server.js"],
+      "env": {
+        "NODE_ENV": "production"
+      },
+      "description": "Spider MCP - Web Search and Web Scraping Tool",
+      "capabilities": {
+        "tools": {}
+      }
+    }
+  }
+}
