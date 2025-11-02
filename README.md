@@ -2,6 +2,10 @@
 
 A web search MCP service based on pure crawler technology, built with Node.js.
 
+<a href="https://glama.ai/mcp/servers/@Bosegluon2/spider-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Bosegluon2/spider-mcp/badge" alt="Spider MCP server" />
+</a>
+
 ## Features
 
 - ❌ **No Official API Required**: Completely based on crawler technology, no dependency on third-party official APIs
